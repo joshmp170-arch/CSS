@@ -21,3 +21,128 @@ body {
     font-family: Helvetica, sans-serif;
     color: #00ff62;
 }
+
+/* Tipos de selectores
+
+    1. Basicos
+
+    Selector universal que selecciona todos los elementos html. Se utiliza un *, generalmente se usa para hacer un reset de los estilos por default.
+
+    Selector de elemento selecciona un tipo de elemento html simplemente con un nombre.
+
+
+*/
+
+
+
+*{
+    color: yellow;
+}
+
+li {
+    color: rgb(0, 255, 13);
+}
+
+/*
+    2. Selectores de clase y ID
+
+    Selecciona los elementos de html que tienen definida una clase o id en sus atributos.
+
+    clase: se usa la notación de punto .nombre-clase
+    id: se usa la notación de numeral: #nombreId
+
+*/
+
+.alehli {
+    background-color:rgb(53, 41, 189);
+}
+
+#asaf {
+    color: rgb(9, 255, 0);
+    font-size: 48px;
+}
+
+.frase {
+    font-family: "Poppins", bold;
+    color: rgb(0, 0, 0);
+}
+
+#coro {
+    background-color: rgb(238, 255, 0);
+}
+
+
+#monstruos {
+    color: rgb(9, 255, 0);
+    font-size: 50px;
+}
+
+.monstruo {
+    font-family: "Poppins", bold;
+    color: rgb(0, 0, 0);
+}
+
+/*
+    3. Selectores combinados
+
+    - Decendientes. Seleccionan elementos dentro de otros elementos.
+
+    selector selector-interno {
+    ...
+    }
+
+*/
+
+section h2 {
+    color: rgb(255, 187, 0);
+}
+
+body .galeria {
+    background-color: rgb(8, 3, 26);
+}
+
+.galeria .monstruos {
+    background-color: rgb(102, 3, 3);
+}
+
+/*
+    
+    - Los Hijos Directos. Selecciona elementos que son hijos directos de un elemento padre.
+    ...
+    }
+*/
+
+.monstruos > li {
+    border: 1 px dashed rgb(238, 255, 0);
+    text-align: center;
+}
+
+/*
+    
+    - El elemento adyacente. Selecciona el primer elemento inmediato despues de otro elemento. es decir su hermano inmediato.
+
+    elemento + elemento-adyacente {
+        ...
+    }
+
+*/
+
+.primero + li {
+    font-size: 2rem;
+    color:rgb(255, 0, 0)
+}
+
+/*
+    
+    - Hermanos General. Selecciona todos los elementos
+
+    elemento ~ elementosHermano {
+        ...
+    }
+
+*/
+
+.primero ~ li {
+   font-family: monospace;
+   text-decoration: line-through
+}
