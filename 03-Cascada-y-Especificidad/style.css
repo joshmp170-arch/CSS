@@ -1,0 +1,47 @@
+/* 
+
+Cascada y Especificidad
+
+Estos dos conceptos se refieren a como el navegador decide aplicar los estilos CSS.
+
+Cascada: Orden de las reglas CSS.
+Especificidad: Valor de las reglas CSS.
+
+1. Cascada
+
+CSS Cascade Style Sheet - Hoja de estilos en cascada.
+
+Si un selector repite a lo largo del código, va a aplicar la última regla escrita.
+
+
+*/
+
+h1 {
+    color: rgba(121, 4, 255, 0.541)!important
+}
+
+h1 {
+    color: rgb(31, 62, 131);
+}
+
+/* 
+
+2. Especificidad
+
+El valor de importancia de los selectores. Se aplicaran del menos importante al más importante.
+
+Selectores de Elemento: 1
+Selectores de clase: 10
+Selectores de ID: 100
+Estilos en linea: 1000
+!important: vale todo!
+
+*/
+
+.tittle {
+    color: rgb(34, 139, 66);
+}
+
+#title {
+    color: rgb(255, 0, 64);
+}
